@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Книжный магазин</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header>
+  <h1>Книжный магазин</h1>
+  <nav id="mainNav" class="hidden"></nav>
+  <div id="userbar" class="hidden"></div>
+</header>
+
+  <div class="container">
+
+    <div id="authView" class="card">
+      <h2>Вход</h2>
+      <input id="loginUsername" placeholder="Имя пользователя">
+      <input id="loginPassword" type="password" placeholder="Пароль">
+      <button class="primary" onclick="loginUser()">Войти</button>
+      <p class="error" id="loginError"></p>
+      <hr>
+      <h2>Регистрация</h2>
+      <input id="regUsername" placeholder="Имя пользователя">
+      <input id="regPassword" type="password" placeholder="Пароль">
+      <select id="regRole">
+        <option value="user">Пользователь</option>
+        <option value="admin">Администратор</option>
+      </select>
+      <button class="primary" onclick="registerUser()">Зарегистрироваться</button>
+      <p class="error" id="regError"></p>
+    </div>
+
+    <div id="catalogView" class="hidden"></div>
+    <div id="myBooksView" class="hidden"></div>
+    <div id="adminBooksView" class="hidden"></div>
+    <div id="adminRentalsView" class="hidden"></div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
